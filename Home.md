@@ -8,3 +8,12 @@ da moze prolaziti kroz predmete)
 Sledeci koraci:Zavrseno je sve sto je planirano.
 
 Zakljucak: Projekat je zavrsen.
+
+Slike projekta:
+
+![](slika1.png)
+![](slika2.png)
+![](slika3.png)
+![](slika4.png)
+![](slika5.png)
+
